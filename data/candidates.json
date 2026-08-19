@@ -1,0 +1,135 @@
+[
+  {
+    "id": "candidate_01",
+    "name": "Alice Johnson",
+    "years_experience": 8,
+    "skills": [
+      "Agile methodologies",
+      "User experience design",
+      "Data analysis",
+      "Stakeholder management",
+      "Product lifecycle management"
+    ],
+    "cover_note": "As a seasoned product manager with a focus on B2B SaaS, I have successfully led multiple product launches that increased user engagement by over 30%. My passion for understanding customer needs drives my approach to product strategy. I am excited about the opportunity to bring my expertise to your team and contribute to innovative solutions.",
+    "resume_summary": "I have over 8 years of experience in product management within the B2B SaaS space. My background includes leading cross-functional teams and delivering high-quality software products that meet market demands. I excel in utilizing data-driven insights to inform product decisions and am skilled in Agile methodologies. My strong communication skills facilitate collaboration with stakeholders at all levels."
+  },
+  {
+    "id": "candidate_02",
+    "name": "Michael Thompson",
+    "years_experience": 10,
+    "skills": [
+      "Market research",
+      "Product strategy",
+      "Customer feedback analysis",
+      "Agile development",
+      "Team leadership"
+    ],
+    "cover_note": "I am enthusiastic about applying for the Senior Product Manager role. With a decade of experience in B2B SaaS, I have a proven track record of driving product innovation and maximizing customer satisfaction. I am particularly drawn to your company\u2019s commitment to leveraging technology for business solutions.",
+    "resume_summary": "With 10 years of experience in product management, I have specialized in the B2B SaaS industry. I have successfully managed product teams, delivered on strategic objectives, and utilized customer feedback to inform product enhancements. My strong analytical skills and deep understanding of market trends have enabled me to launch products that resonate with users."
+  },
+  {
+    "id": "candidate_03",
+    "name": "Sophia Williams",
+    "years_experience": 6,
+    "skills": [
+      "User research",
+      "Agile methodologies",
+      "Product roadmapping",
+      "Data-driven decision making",
+      "Collaboration"
+    ],
+    "cover_note": "I am eager to contribute to your team as a Senior Product Manager. My experience in the B2B SaaS sector has equipped me with the skills to define product vision and execute on strategic initiatives. I believe my user-centric approach aligns perfectly with your company's goals.",
+    "resume_summary": "I have 6 years of product management experience, primarily in the B2B SaaS field. My focus has been on collaborating with cross-functional teams to deliver high-quality software solutions. I am adept at using data to drive product decisions and have a strong background in Agile methodologies. I am passionate about creating products that enhance user experience."
+  },
+  {
+    "id": "candidate_04",
+    "name": "David Brown",
+    "years_experience": 5,
+    "skills": [
+      "Product development",
+      "Stakeholder communication",
+      "Agile frameworks",
+      "Competitive analysis"
+    ],
+    "cover_note": "I am interested in the Senior Product Manager position. While I have significant experience in product development, I am eager to deepen my understanding of B2B SaaS. I am confident my ability to communicate with stakeholders will be an asset to your team.",
+    "resume_summary": "I have 5 years of experience in product management, focusing on software development and agile practices. My role has involved collaborating with various teams to ensure product success. While my primary experience is not exclusively in B2B SaaS, I am keen to expand my expertise in this area and contribute effectively."
+  },
+  {
+    "id": "candidate_05",
+    "name": "Emily Garcia",
+    "years_experience": 4,
+    "skills": [
+      "Market analysis",
+      "Product marketing",
+      "Customer insights",
+      "Agile project management"
+    ],
+    "cover_note": "I believe I can bring a fresh perspective to your product team. My experience in product marketing and market analysis has provided me with valuable insights into customer needs. I am looking forward to the opportunity to grow in a B2B SaaS environment.",
+    "resume_summary": "I have 4 years of product experience, primarily in product marketing and market research. While I lack extensive experience specifically in B2B SaaS, I have worked closely with product teams to understand user requirements and market trends. I am eager to learn and apply my skills in a new context."
+  },
+  {
+    "id": "candidate_06",
+    "name": "Joshua Martinez",
+    "years_experience": 7,
+    "skills": [
+      "Software development",
+      "Agile methodologies",
+      "Project management",
+      "Customer relations"
+    ],
+    "cover_note": "I am excited about the possibility of joining your team as a Senior Product Manager. My experience in software development has given me a technical perspective, but I am still developing my product management skills specifically in the B2B SaaS sector. I look forward to the challenge.",
+    "resume_summary": "With 7 years in the tech industry, I have focused on software development and project management. While I have some experience in product management, I am looking to pivot more into B2B SaaS roles. I have a strong foundation in Agile methodologies and understand the importance of aligning products with customer needs."
+  },
+  {
+    "id": "candidate_07",
+    "name": "Olivia Lee",
+    "years_experience": 3,
+    "skills": [
+      "Project coordination",
+      "Customer feedback",
+      "Basic market research",
+      "Team collaboration"
+    ],
+    "cover_note": "I am applying for the Senior Product Manager role, as I see it as a great opportunity to build on my project coordination experience. I have worked with product teams and have a basic understanding of market research. I am eager to learn more about B2B SaaS.",
+    "resume_summary": "I have 3 years of experience in project coordination within a tech environment. My work has primarily focused on facilitating communication between teams and gathering customer feedback. While I am still early in my career, I am enthusiastic about developing my skills in product management and understanding the B2B SaaS landscape."
+  },
+  {
+    "id": "candidate_08",
+    "name": "Daniel Kim",
+    "years_experience": 2,
+    "skills": [
+      "Sales experience",
+      "Basic analytics",
+      "Customer service",
+      "Data entry"
+    ],
+    "cover_note": "I am interested in the Senior Product Manager position, although I do not have direct product management experience. I believe my sales background can provide useful insights into customer needs. I am eager to learn and grow in a new role.",
+    "resume_summary": "I have 2 years of experience in sales, which has provided me with exposure to customer interactions and service. While my background is not in product management, I have developed basic analytical skills through my work. I am looking for an opportunity to transition into a product-focused role and contribute to a dynamic team."
+  },
+  {
+    "id": "candidate_09",
+    "name": "Laura Nguyen",
+    "years_experience": 1,
+    "skills": [
+      "Administrative support",
+      "Data entry",
+      "Customer service",
+      "Basic project tracking"
+    ],
+    "cover_note": "I would like to apply for the Senior Product Manager position, although I have limited experience in product management. I am very organized and detail-oriented, which I believe could be beneficial. I am willing to learn on the job.",
+    "resume_summary": "I have 1 year of administrative support experience in a corporate environment. My work has involved managing schedules and assisting teams with project tracking. While I do not have direct experience in product management, I am eager to gain new skills and contribute to a successful team in any way I can."
+  },
+  {
+    "id": "candidate_10",
+    "name": "James Smith",
+    "years_experience": 0,
+    "skills": [
+      "Internship experience",
+      "Basic research",
+      "Customer service",
+      "Communication skills"
+    ],
+    "cover_note": "I am applying for the Senior Product Manager position, but I am a recent graduate with no product management experience. I am a fast learner and am excited about the opportunity to work in a tech environment. I hope to gain valuable experience and contribute to the team.",
+    "resume_summary": "I recently graduated with a degree in Business Administration and have completed an internship focused on customer service. While I do not have experience in product management, I have developed strong communication skills and a desire to learn. I am seeking an entry-level opportunity to start my career in a dynamic field."
+  }
+]

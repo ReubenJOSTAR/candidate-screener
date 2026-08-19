@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+data/customers.json
+graph/customer_graph.gpickle
+eval/results.json
+venv
+*.egg-info/
+.pytest_cache/
+.coverage
+dist/
+build/
+*.log
+.DS_Store
+.idea/
