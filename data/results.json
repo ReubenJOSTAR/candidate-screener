@@ -32,7 +32,7 @@
       },
       "experience_relevance": {
         "score": 10,
-        "reasoning": "The candidate has 10 years of directly relevant experience in B2B SaaS product management, exceeding the required experience level."
+        "reasoning": "The candidate has 10 years of directly relevant experience in B2B SaaS product management, aligning perfectly with the role's requirements."
       },
       "communication_clarity": {
         "score": 8,
@@ -50,15 +50,15 @@
     "scores": {
       "skill_match": {
         "score": 7,
-        "reasoning": "The candidate has relevant experience in B2B SaaS and Agile methodologies, but lacks some required skills like proficiency in specific product management tools and mentorship experience."
+        "reasoning": "The candidate has relevant experience in B2B SaaS and Agile methodologies, but lacks some required skills such as proficiency in specific product management tools and mentorship experience."
       },
       "experience_relevance": {
         "score": 8,
-        "reasoning": "The candidate has 6 years of relevant experience in B2B SaaS product management, which aligns well with the job requirements, though they are at the lower end of the experience range."
+        "reasoning": "The candidate has 6 years of relevant experience in B2B SaaS product management, which aligns well with the job requirements, though they are slightly below the preferred experience range."
       },
       "communication_clarity": {
         "score": 7,
-        "reasoning": "The candidate's cover note is clear and specific about their experience and alignment with the role, but it lacks some tailored details regarding the company's specific needs."
+        "reasoning": "The candidate's cover note is clear and demonstrates relevant experience, but it lacks specific examples and a stronger connection to the job responsibilities."
       }
     },
     "reasoning_summary": "Skill: 7/10, Experience: 8/10, Communication: 7/10",
@@ -98,7 +98,7 @@
       },
       "experience_relevance": {
         "score": 5,
-        "reasoning": "The candidate has relevant experience in software development and Agile methodologies but lacks direct product management experience in a B2B SaaS environment."
+        "reasoning": "The candidate has 7 years of experience and a strong foundation in Agile methodologies, but lacks direct product management experience specifically in the B2B SaaS sector."
       },
       "communication_clarity": {
         "score": 4,
@@ -168,7 +168,7 @@
       },
       "communication_clarity": {
         "score": 2,
-        "reasoning": "The candidate's cover note is vague and lacks specific examples or a clear understanding of the product management role, indicating limited relevant experience."
+        "reasoning": "The candidate's cover note is vague and lacks specific examples or understanding of the product management role, indicating a limited grasp of the required skills."
       }
     },
     "reasoning_summary": "Skill: 2/10, Experience: 2/10, Communication: 2/10",
@@ -182,7 +182,7 @@
     "scores": {
       "skill_match": {
         "score": 0,
-        "reasoning": "The candidate has no relevant experience or skills that align with the requirements for a Senior Product Manager in a B2B SaaS environment."
+        "reasoning": "The candidate has no relevant experience or skills that align with the requirements for the Senior Product Manager position."
       },
       "experience_relevance": {
         "score": 0,
@@ -208,7 +208,7 @@
       },
       "experience_relevance": {
         "score": 0,
-        "reasoning": "The candidate has no relevant product management experience and is applying for a senior role, which is a significant seniority mismatch."
+        "reasoning": "The candidate has no relevant product management experience and is applying for a senior role, indicating a significant seniority mismatch."
       },
       "communication_clarity": {
         "score": 2,
